@@ -1,16 +1,20 @@
-## Hi there 👋
+## Nikita Aleksashenkov
 
-<!--
-**naleksashenkov/naleksashenkov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+C#/.NET developer and team lead. I lead five developers at a top-5 bank in
+Uzbekistan, and I spend most of my time on systems that are already in
+production and already in trouble — legacy remediation, integration design,
+and getting broken business processes to behave.
 
-Here are some ideas to get you started:
+**Working with:** C# · .NET Framework / Standard / Core · Oracle, MS SQL,
+PostgreSQL · Kafka, RabbitMQ, ClickHouse · REST APIs · Docker, CI/CD ·
+Creatio & BPMSoft
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of what I build day to day is behind NDA — banking systems and client
+projects. What's here is the part I can show: side projects, tooling, and
+things I wrote because the library I needed didn't exist.
+
+**Currently:** building an extensible CometD/Bayeux long-polling client for
+.NET — existing clients don't handle authentication, so this one makes it
+pluggable.
+
+🔗 [LinkedIn](https://www.linkedin.com/in/nikita-aleksashenkov/)
